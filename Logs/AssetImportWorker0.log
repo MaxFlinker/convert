@@ -1,0 +1,1798 @@
+Using pre-set license
+Built from '2021.3/respin/2021.3.45f2-0da89fac8e' branch; Version is '2021.3.45f2 (88f88f591b2e) revision 8976527'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Professional' Language: 'en' Physical Memory: 7926 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\Unity 2021.3.45f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/maxfl/convert
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+59022
+Successfully changed project path to: C:/Users/maxfl/convert
+C:/Users/maxfl/convert
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [3004] Host "[IP] 192.168.22.116 [Port] 0 [Flags] 2 [Guid] 1147746488 [EditorId] 1147746488 [Version] 1048832 [Id] WindowsEditor(7,Inspire) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [3004] Host "[IP] 192.168.22.116 [Port] 0 [Flags] 2 [Guid] 1147746488 [EditorId] 1147746488 [Version] 1048832 [Id] WindowsEditor(7,Inspire) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with {0} workers.
+Refreshing native plugins compatible for Editor in 567.68 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2021.3.45f2 (88f88f591b2e)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/Unity 2021.3.45f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/maxfl/convert/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics (ID=0x9a78)
+    Vendor:   Intel
+    VRAM:     3963 MB
+    Driver:   31.0.101.5333
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/Unity 2021.3.45f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/Unity 2021.3.45f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/Unity 2021.3.45f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56288
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/Unity 2021.3.45f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.329662 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 261.69 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in 15.560 seconds
+Domain Reload Profiling:
+	ReloadAssembly (15562ms)
+		BeginReloadAssembly (13606ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (3ms)
+		EndReloadAssembly (1091ms)
+			LoadAssemblies (13601ms)
+			RebuildTransferFunctionScriptingTraits (60ms)
+			SetupTypeCache (223ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (65ms)
+			SetupLoadedEditorAssemblies (671ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (22ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (262ms)
+				BeforeProcessingInitializeOnLoad (3ms)
+				ProcessInitializeOnLoadAttributes (247ms)
+				ProcessInitializeOnLoadMethodAttributes (136ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.013707 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 1.64 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  6.171 seconds
+Domain Reload Profiling:
+	ReloadAssembly (6172ms)
+		BeginReloadAssembly (167ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (27ms)
+		EndReloadAssembly (5619ms)
+			LoadAssemblies (4033ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (358ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (79ms)
+			SetupLoadedEditorAssemblies (1146ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (61ms)
+				ProcessInitializeOnLoadAttributes (1051ms)
+				ProcessInitializeOnLoadMethodAttributes (20ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Refreshing native plugins compatible for Editor in 1.50 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3082 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (46.4 KB). Loaded Objects now: 3542.
+Memory consumption went from 110.4 MB to 110.4 MB.
+Total: 3.048600 ms (FindLiveObjects: 0.281300 ms CreateObjectMapping: 0.100000 ms MarkObjects: 2.561000 ms  DeleteObjects: 0.104500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 4893.344349 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Container_01.prefab
+  artifactKey: Guid(48612e18fa52a8c40971a2c36c6fb181) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Container_01.prefab using Guid(48612e18fa52a8c40971a2c36c6fb181) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c732c33e2b619b507fd6d1f467ab1a9') in 0.440503 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Concrete_Rust_Open_01.prefab
+  artifactKey: Guid(751040382a689f1438b9d0bd173f7970) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Concrete_Rust_Open_01.prefab using Guid(751040382a689f1438b9d0bd173f7970) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1d4b928634f3d0560c5898a4e87ad79f') in 0.174906 seconds 
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000213 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Concrete_Open_01.prefab
+  artifactKey: Guid(0144b4b5b5a2b49458564d9bb18a711d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Concrete_Open_01.prefab using Guid(0144b4b5b5a2b49458564d9bb18a711d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c17e1eb26bada4f5323f33e753ef5c7b') in 0.109076 seconds 
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_x1_02.prefab
+  artifactKey: Guid(d9dc1e244230d1e4796d432c50cde755) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_x1_02.prefab using Guid(d9dc1e244230d1e4796d432c50cde755) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '840b30a5a628e96a2f98855ce82e5cf1') in 0.084168 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Scout_Female_01.prefab
+  artifactKey: Guid(145e4b15636b57d47bb0d069eb16834f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Scout_Female_01.prefab using Guid(145e4b15636b57d47bb0d069eb16834f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8f81480e2afecd0e6a164a1e094227dc') in 0.120500 seconds 
+Number of asset objects unloaded after import = 245
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Vent_01.prefab
+  artifactKey: Guid(3e033d750be697f498eb1cafdb31fd5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Vent_01.prefab using Guid(3e033d750be697f498eb1cafdb31fd5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0bbbe4e9fb53f05fb3b8ea5e7a2d6878') in 0.087596 seconds 
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_Vehicle_Standard_01.mat
+  artifactKey: Guid(7c26cf0bfe31c4247ad0de127e8e305f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_Vehicle_Standard_01.mat using Guid(7c26cf0bfe31c4247ad0de127e8e305f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '97ac19c38a0ef4c12714e923fde3595b') in 0.314124 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters
+  artifactKey: Guid(5537359876f4482469122bf9bf4d5685) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters using Guid(5537359876f4482469122bf9bf4d5685) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '780454112e0b66d8adc19e76c7738d70') in 0.022399 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Wood_02.prefab
+  artifactKey: Guid(8f98180107534f34b890c6b9dc9c6d05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Wood_02.prefab using Guid(8f98180107534f34b890c6b9dc9c6d05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c0d248dbd7014cd5a1e05c97f0536113') in 0.077940 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Business_Male_01.prefab
+  artifactKey: Guid(e8efe5fb8015b9f4e985cffca51976f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Business_Male_01.prefab using Guid(e8efe5fb8015b9f4e985cffca51976f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '385f7b39c0c9615e9ce4a358bb41c4df') in 0.433351 seconds 
+Number of asset objects unloaded after import = 255
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Wood_03.prefab
+  artifactKey: Guid(1f826b31b8d6b834e82aa2ca0a8c22e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Wood_03.prefab using Guid(1f826b31b8d6b834e82aa2ca0a8c22e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5b922b121452e436c0e07f9494750b85') in 0.094165 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/PolygonApocalypse/Textures/SimpleSky.png
+  artifactKey: Guid(cb98e548f8e72fb4889a0b2a5b558c22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Textures/SimpleSky.png using Guid(cb98e548f8e72fb4889a0b2a5b558c22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bcc06200c4a021b8e5a926d0de44196f') in 0.322755 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Cool_Female_01.prefab
+  artifactKey: Guid(5ca4581ce598741409bac0c6f1bcf24c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Cool_Female_01.prefab using Guid(5ca4581ce598741409bac0c6f1bcf24c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b9d01637c03d14da66221e6c46775cde') in 0.195052 seconds 
+Number of asset objects unloaded after import = 245
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Wanderer_Male_01.prefab
+  artifactKey: Guid(978e4e824620a0f40a841eccaf23a994) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Wanderer_Male_01.prefab using Guid(978e4e824620a0f40a841eccaf23a994) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '789e56bfb393f7ac8bba356bdb518a54') in 0.207952 seconds 
+Number of asset objects unloaded after import = 242
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Nun_Female_01.prefab
+  artifactKey: Guid(1099c32bb8860d34e9d77177fdc8ddf6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Nun_Female_01.prefab using Guid(1099c32bb8860d34e9d77177fdc8ddf6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f0ebbd5f1ebaed85243b208b09457f34') in 0.348815 seconds 
+Number of asset objects unloaded after import = 237
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/PolygonApocalypse/Textures/PolygonApocalypse_Texture_02_A.png
+  artifactKey: Guid(2dcf5e56081e49c47ab257f79f5e5cca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Textures/PolygonApocalypse_Texture_02_A.png using Guid(2dcf5e56081e49c47ab257f79f5e5cca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7cc491c9aa1e00ec97773ea9c79a2618') in 0.110660 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_04_A.mat
+  artifactKey: Guid(2bf2f69a5c3f9eb45b1db58fb7f33a00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_04_A.mat using Guid(2bf2f69a5c3f9eb45b1db58fb7f33a00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6b322ed8d39298294cdb0a0f2f2008c2') in 0.086144 seconds 
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_x1_01.prefab
+  artifactKey: Guid(5f0025e958817e446aaed10a1ff0902f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_x1_01.prefab using Guid(5f0025e958817e446aaed10a1ff0902f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b455889b6d79abe8c00c718035890a6b') in 0.128708 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_x2_01.prefab
+  artifactKey: Guid(5d4dcf619c53d8a4ca1c72c4dfe7cc34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_x2_01.prefab using Guid(5d4dcf619c53d8a4ca1c72c4dfe7cc34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '873cb7da4e283316cb75d79d76602b50') in 0.323051 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Criminal_Male_01.prefab
+  artifactKey: Guid(aab8f459d9f6f1840a3731182032078d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Criminal_Male_01.prefab using Guid(aab8f459d9f6f1840a3731182032078d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f65a5264602ad6c865e2f5331d9269c2') in 0.135814 seconds 
+Number of asset objects unloaded after import = 245
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Pallet_01.prefab
+  artifactKey: Guid(252f18ecde3679f45b660f84c88bdf80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Pallet_01.prefab using Guid(252f18ecde3679f45b660f84c88bdf80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4bd95d479ab0c515337181dc8de6c9ab') in 0.149215 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Hunter_Male_01.prefab
+  artifactKey: Guid(bb300d8944d3a594f8a617a030409eb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Hunter_Male_01.prefab using Guid(bb300d8944d3a594f8a617a030409eb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '98223cf2d5ea9e348658a772af889f72') in 0.299042 seconds 
+Number of asset objects unloaded after import = 262
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Mechanic_Female_01.prefab
+  artifactKey: Guid(027cd57972e60824ca74f44e0d80ea9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Mechanic_Female_01.prefab using Guid(027cd57972e60824ca74f44e0d80ea9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6aa836c788380e3fc0dda06e3914b6eb') in 0.246749 seconds 
+Number of asset objects unloaded after import = 250
+========================================================================
+Received Import Request.
+  Time since last request: 0.000871 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ladder_01.prefab
+  artifactKey: Guid(5ab175780d70e8e45b3eea7e594620d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ladder_01.prefab using Guid(5ab175780d70e8e45b3eea7e594620d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '15e5f027b76c2e90a46459abdeb8e006') in 0.332437 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Concrete_01.prefab
+  artifactKey: Guid(c988eb4e2578dd849a61402c03c5ee84) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Concrete_01.prefab using Guid(c988eb4e2578dd849a61402c03c5ee84) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '96e1d81aeb57038b5fc5a49dda048334') in 0.092103 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Wood_01.prefab
+  artifactKey: Guid(4ba8e3a7f65eabb4480a8692eee3965f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Wood_01.prefab using Guid(4ba8e3a7f65eabb4480a8692eee3965f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '249b30a657fb97f85eb76f6051a032fa') in 0.102648 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Press_Male_01.prefab
+  artifactKey: Guid(bb3dc6915a06dcb4796c2e62d7d40669) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Press_Male_01.prefab using Guid(bb3dc6915a06dcb4796c2e62d7d40669) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '64d5956b71f77a9b2233fdc82da4e529') in 0.283802 seconds 
+Number of asset objects unloaded after import = 250
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Apartment_01.prefab
+  artifactKey: Guid(0c045340be0090e43a49114a88f6597d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Apartment_01.prefab using Guid(0c045340be0090e43a49114a88f6597d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c81c9b2f3f9a3e82801d328bb4391a4a') in 1.442826 seconds 
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Punk_Female_01.prefab
+  artifactKey: Guid(20d863b9f1bb8464f96d58e9319f7088) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Punk_Female_01.prefab using Guid(20d863b9f1bb8464f96d58e9319f7088) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ea0c34531d460f926b67c0757f2f5a78') in 0.184067 seconds 
+Number of asset objects unloaded after import = 242
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Soldier_Female_01.prefab
+  artifactKey: Guid(b1b8d24198898074e9e7a0a14af7ba95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Soldier_Female_01.prefab using Guid(b1b8d24198898074e9e7a0a14af7ba95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe6cb9b02dddededb4f900b4075cfd35') in 0.368185 seconds 
+Number of asset objects unloaded after import = 252
+========================================================================
+Received Import Request.
+  Time since last request: 0.000197 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Stone_x2_01.prefab
+  artifactKey: Guid(09f6dcdf77c3c114e822909385b37310) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Stone_x2_01.prefab using Guid(09f6dcdf77c3c114e822909385b37310) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1bad968a6fed82f2dc97fd2662a1519d') in 0.118769 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Teen_Female_01.prefab
+  artifactKey: Guid(da9cdc9076b584147bdf535245f9454e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Teen_Female_01.prefab using Guid(da9cdc9076b584147bdf535245f9454e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '11234b6b861fb56c047cf9fcbe4c2adf') in 0.377283 seconds 
+Number of asset objects unloaded after import = 245
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Wood_01.prefab
+  artifactKey: Guid(41e3015ad2c64494487c154fcc51f8a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Wood_01.prefab using Guid(41e3015ad2c64494487c154fcc51f8a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3034d322c37587e28ddee8b13cefc8c2') in 0.097750 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Sheriff_Male_01.prefab
+  artifactKey: Guid(d9f6a33196dbe594b893efa7ad5f43a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Sheriff_Male_01.prefab using Guid(d9f6a33196dbe594b893efa7ad5f43a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0ed1b21581bc4a64b3f61c8651044bb1') in 0.154763 seconds 
+Number of asset objects unloaded after import = 240
+========================================================================
+Received Import Request.
+  Time since last request: 0.000616 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Emo_Female_01.prefab
+  artifactKey: Guid(0ac3d11c8cf5cc84e842a38373f754e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Emo_Female_01.prefab using Guid(0ac3d11c8cf5cc84e842a38373f754e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f8ea0431fc1a9f7e91ba8d1952e8c8a7') in 0.311576 seconds 
+Number of asset objects unloaded after import = 250
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_x1_01.prefab
+  artifactKey: Guid(cc3900868c8fb4a448060c775d8c632a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_x1_01.prefab using Guid(cc3900868c8fb4a448060c775d8c632a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d1c1cf2ef5102a9e90b76937e6ddad7') in 0.110728 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_End_Curved_Wood_01.prefab
+  artifactKey: Guid(3051f3032744ce041a3aa54613bee80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_End_Curved_Wood_01.prefab using Guid(3051f3032744ce041a3aa54613bee80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3beb45f073376cc7c89f53c3d60237f') in 0.180757 seconds 
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/PolygonApocalypse/Textures/PolygonApocalypse_Texture_01_A.png
+  artifactKey: Guid(822402f846727b24890cc7d5f5430675) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Textures/PolygonApocalypse_Texture_01_A.png using Guid(822402f846727b24890cc7d5f5430675) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1c6eee4cd25ba9bfff5e5acaf702fe3d') in 0.146752 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Zombie_Female_01.prefab
+  artifactKey: Guid(807784d16a875e0499c116c9506424aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Zombie_Female_01.prefab using Guid(807784d16a875e0499c116c9506424aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2221c164df0655d1e0f14e7aacfdef3a') in 0.175223 seconds 
+Number of asset objects unloaded after import = 235
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Zombie_Female_02.prefab
+  artifactKey: Guid(115e889341316e74b9a33d9cbcdd61b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Zombie_Female_02.prefab using Guid(115e889341316e74b9a33d9cbcdd61b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5a8da4aca5c27b7fd05baa3dfef9b6a5') in 0.168384 seconds 
+Number of asset objects unloaded after import = 235
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ladder_End_01.prefab
+  artifactKey: Guid(426b075a7f762fa4b9ceff6651105eaa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ladder_End_01.prefab using Guid(426b075a7f762fa4b9ceff6651105eaa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f6ff1197514dda9ddf02911068e2a6ca') in 0.159277 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000404 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Hatch_01.prefab
+  artifactKey: Guid(187fd8939ae640d41b4dc79db2d84048) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Hatch_01.prefab using Guid(187fd8939ae640d41b4dc79db2d84048) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bed7fd6b3ca872de63f9d8383e8b6e82') in 0.101118 seconds 
+Number of asset objects unloaded after import = 24
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_Road_Standard_01.mat
+  artifactKey: Guid(21c1e0845fe50de4bacf0970b304729c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_Road_Standard_01.mat using Guid(21c1e0845fe50de4bacf0970b304729c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c6ba6467b0b307b7b5fc94aa81a36e93') in 0.520675 seconds 
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_PillarBlock_01.prefab
+  artifactKey: Guid(345763650781a214c878bda48462957f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_PillarBlock_01.prefab using Guid(345763650781a214c878bda48462957f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7d57483c93c660a271340415d752c74d') in 0.140934 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Zombie_Male_02.prefab
+  artifactKey: Guid(e8e6a8d0d7d9a1245a0d143f23cc283b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Zombie_Male_02.prefab using Guid(e8e6a8d0d7d9a1245a0d143f23cc283b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '470f6aaab2d7843012517790d406810b') in 0.183879 seconds 
+Number of asset objects unloaded after import = 235
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Waitress_Female_01.prefab
+  artifactKey: Guid(18b702f0810d226498ca4d97993a06e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Waitress_Female_01.prefab using Guid(18b702f0810d226498ca4d97993a06e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '08e2b2df9c59af3f52f00d808d031f44') in 0.220486 seconds 
+Number of asset objects unloaded after import = 240
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Entrance_01.prefab
+  artifactKey: Guid(1adaff2ae3c885544bd8e9bd7b670c92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Entrance_01.prefab using Guid(1adaff2ae3c885544bd8e9bd7b670c92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '181c5cfa753550994ce2d4b866aba69a') in 0.098379 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_x2_02.prefab
+  artifactKey: Guid(344cc7583e3bff840bfa8ab0ee79aff9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_x2_02.prefab using Guid(344cc7583e3bff840bfa8ab0ee79aff9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7175bce6f95840a621cf1c7f72080991') in 0.127492 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Biker_Male_01.prefab
+  artifactKey: Guid(af169be12f376ce46a3e6b4bee8b8ffe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Biker_Male_01.prefab using Guid(af169be12f376ce46a3e6b4bee8b8ffe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '21abc5a2b3cc5f2e50bd25781fa53f72') in 0.200211 seconds 
+Number of asset objects unloaded after import = 245
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Pallet_02.prefab
+  artifactKey: Guid(84bddd3fa28955840889d72912f728ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Pallet_02.prefab using Guid(84bddd3fa28955840889d72912f728ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37a487be1736cc088b58f7032196a9cb') in 0.157817 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_Door_01.prefab
+  artifactKey: Guid(623e9ef7ccd815743894b9a606359df2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_Door_01.prefab using Guid(623e9ef7ccd815743894b9a606359df2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dbd7d7cbe0c18deac8698b57d2c91f1b') in 0.103067 seconds 
+Number of asset objects unloaded after import = 27
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Eastern_Female_01.prefab
+  artifactKey: Guid(863a55b2639294147b8c2bb8a2147ae9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Eastern_Female_01.prefab using Guid(863a55b2639294147b8c2bb8a2147ae9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7c7e2daed5ce4cbc4c8084ddbe97335') in 0.149570 seconds 
+Number of asset objects unloaded after import = 247
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonApocalypse/Materials
+  artifactKey: Guid(9f3f4e9e47f381541bbb3f0350a3e62d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Materials using Guid(9f3f4e9e47f381541bbb3f0350a3e62d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8108f932e62413edc92b2ec6220b50ea') in 0.041826 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000488 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Patient_Female_01.prefab
+  artifactKey: Guid(a843ba3df52b78140983750ba723feba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Patient_Female_01.prefab using Guid(a843ba3df52b78140983750ba723feba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e5617883395614d255e05e29303d5d81') in 0.256377 seconds 
+Number of asset objects unloaded after import = 235
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_End_Curved_Concrete_01.prefab
+  artifactKey: Guid(db57c043274921f47b7d2238258f5e4d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_End_Curved_Concrete_01.prefab using Guid(db57c043274921f47b7d2238258f5e4d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6616373c71258bd77218dd1532897f1c') in 0.096102 seconds 
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Curved_Concrete_01.prefab
+  artifactKey: Guid(da9bc7b61c1564e47a6be9660adddee7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Curved_Concrete_01.prefab using Guid(da9bc7b61c1564e47a6be9660adddee7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dd09312c9cc023e8fe8581c031f1c339') in 0.105559 seconds 
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ladder_Rust_01.prefab
+  artifactKey: Guid(102907a72e1abd841be7f7cc54a76a60) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ladder_Rust_01.prefab using Guid(102907a72e1abd841be7f7cc54a76a60) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b390947bcffae4067d0004adbceefe0e') in 0.179520 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_Wood_01.prefab
+  artifactKey: Guid(8a8509e45c4974f4e889d9ebbc70f718) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_Wood_01.prefab using Guid(8a8509e45c4974f4e889d9ebbc70f718) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6721417d7f30c46156f0b7eb428a7370') in 0.135058 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Stone_01.prefab
+  artifactKey: Guid(e26c904fc2ace3f478fb4b50f6340d53) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Stone_01.prefab using Guid(e26c904fc2ace3f478fb4b50f6340d53) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e24e2f36f2bf404abf4097092c67cb55') in 0.104834 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_02_A.mat
+  artifactKey: Guid(dfab048ce97a1b844bef2e7d0899a02f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_02_A.mat using Guid(dfab048ce97a1b844bef2e7d0899a02f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7e37d30ca6fbff7b39193efb8435debd') in 0.084927 seconds 
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Islander_Male_01.prefab
+  artifactKey: Guid(e6c3452fd866c464d897b540cc856c41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Islander_Male_01.prefab using Guid(e6c3452fd866c464d897b540cc856c41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef9ac27d9d5da8844de8d63556e11d67') in 0.230600 seconds 
+Number of asset objects unloaded after import = 242
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_01_A.mat
+  artifactKey: Guid(5bb68a94905ffc0418608fc7e572ea42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_01_A.mat using Guid(5bb68a94905ffc0418608fc7e572ea42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '36143ff07cc44b5fd907ee49822da0f9') in 0.125591 seconds 
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Hazmat_Male_01.prefab
+  artifactKey: Guid(d91ede30c57f9e64cb6e7ac51e28ff35) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Hazmat_Male_01.prefab using Guid(d91ede30c57f9e64cb6e7ac51e28ff35) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aaeac3bd3851f6e5bfd6bc2c4fd87fcf') in 0.144408 seconds 
+Number of asset objects unloaded after import = 235
+========================================================================
+Received Import Request.
+  Time since last request: 0.000880 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Cool_Male_01.prefab
+  artifactKey: Guid(e2d415ab74b8cd44d997ab29bd081294) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Cool_Male_01.prefab using Guid(e2d415ab74b8cd44d997ab29bd081294) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '205b7aa1140d26cce2219b7b05567c75') in 0.209931 seconds 
+Number of asset objects unloaded after import = 248
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_RiotCop_Male_01.prefab
+  artifactKey: Guid(040c180181105224d8d03746446e080a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_RiotCop_Male_01.prefab using Guid(040c180181105224d8d03746446e080a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ddc7b0c93f426e9687b01cafbf4707f6') in 0.446309 seconds 
+Number of asset objects unloaded after import = 272
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonApocalypse/Textures/PolygonApocalypse_Texture_03_A.png
+  artifactKey: Guid(efd5730912d744e4fbfa7c03bfabae51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Textures/PolygonApocalypse_Texture_03_A.png using Guid(efd5730912d744e4fbfa7c03bfabae51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c4e907a17ff8760f98cc5182b817ad71') in 0.114865 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000303 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Concrete_Floor_01.prefab
+  artifactKey: Guid(c2418ccb7814aa64d8e64256f6a7c25e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Concrete_Floor_01.prefab using Guid(c2418ccb7814aa64d8e64256f6a7c25e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '50db93be44f4436d4556618fc157979a') in 0.204576 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_AutoRepair_01.prefab
+  artifactKey: Guid(77c2e2e401f5ad04ea0f6853a3f3558d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_AutoRepair_01.prefab using Guid(77c2e2e401f5ad04ea0f6853a3f3558d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '96ec35cbd3f8354a2d23e2116f38fd96') in 0.111324 seconds 
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Hatch_Round_01.prefab
+  artifactKey: Guid(11b6c5bc2c4fcbe499cfba9100a87524) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Hatch_Round_01.prefab using Guid(11b6c5bc2c4fcbe499cfba9100a87524) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a88901fe3266b3aa999295afed85cb05') in 0.132059 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Concrete_02.prefab
+  artifactKey: Guid(b5c7f582e70be9a4e9029ce1f56e43b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Concrete_02.prefab using Guid(b5c7f582e70be9a4e9029ce1f56e43b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '15419274931e61a8f4eedc7b70bd710b') in 0.161814 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.053655 seconds.
+  path: Assets/PolygonApocalypse/Textures/PolygonApocalypse_Texture_04_A.png
+  artifactKey: Guid(eff13d0a0865c3245936191f4def5eab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Textures/PolygonApocalypse_Texture_04_A.png using Guid(eff13d0a0865c3245936191f4def5eab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '899ea3d6dc4b270fd5cb9084ac4f341b') in 0.084403 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Teen_Male_01.prefab
+  artifactKey: Guid(beecc60259940fb4883c123adc4e992f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Teen_Male_01.prefab using Guid(beecc60259940fb4883c123adc4e992f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '476bb8601169baede9c73fa1a23f5457') in 0.170834 seconds 
+Number of asset objects unloaded after import = 240
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Nerd_Female_01.prefab
+  artifactKey: Guid(9aa62c3317bc32048baca61e3360c7ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Nerd_Female_01.prefab using Guid(9aa62c3317bc32048baca61e3360c7ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a8ccd85920c62c04c6be336e3722768b') in 0.163680 seconds 
+Number of asset objects unloaded after import = 252
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Homeless_Male_01.prefab
+  artifactKey: Guid(5f12d3436f23d6e4a8e79bba8ca88303) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Homeless_Male_01.prefab using Guid(5f12d3436f23d6e4a8e79bba8ca88303) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed657c8b82d8892d38b6fed765818cee') in 0.194408 seconds 
+Number of asset objects unloaded after import = 245
+========================================================================
+Received Import Request.
+  Time since last request: 0.000282 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Corrugated_01.prefab
+  artifactKey: Guid(e1724d9ae9121f54690330d6396a64ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ceiling_Corrugated_01.prefab using Guid(e1724d9ae9121f54690330d6396a64ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '76102e76667c7d90f2de7ec39e202b0c') in 0.103443 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Container_x2_01.prefab
+  artifactKey: Guid(56bc3a4e99434fc4685f7732cbba97b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Floor_Container_x2_01.prefab using Guid(56bc3a4e99434fc4685f7732cbba97b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '403def40db8a39c47d841f65e9bfae69') in 0.120206 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_03_A.mat
+  artifactKey: Guid(5e8fc9c7c99b13c42a3462f542806e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Materials/PolygonApocalypse_Material_03_A.mat using Guid(5e8fc9c7c99b13c42a3462f542806e21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c1fb15564a2a432744531de4d8cf0232') in 0.096279 seconds 
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_Concrete_01.prefab
+  artifactKey: Guid(3d10472407ff94041bdc429c2e43e7a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_Concrete_01.prefab using Guid(3d10472407ff94041bdc429c2e43e7a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '86fa8e0d0a3e36197b008209461e51df') in 0.151012 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Soldier_Male_01.prefab
+  artifactKey: Guid(0a08fd84400ab0c41b7a22b7fd0b90a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Soldier_Male_01.prefab using Guid(0a08fd84400ab0c41b7a22b7fd0b90a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e4cc4241a48cdce38b1d108a9dcd0dcd') in 0.199410 seconds 
+Number of asset objects unloaded after import = 255
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Stairs_Single_01.prefab
+  artifactKey: Guid(3d9d3f8d49834d74a9a8ec1e806ef122) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Stairs_Single_01.prefab using Guid(3d9d3f8d49834d74a9a8ec1e806ef122) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '869cbbb71f4994789600898e490d1e1c') in 0.125905 seconds 
+Number of asset objects unloaded after import = 27
+========================================================================
+Received Import Request.
+  Time since last request: 0.000137 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_x1_02.prefab
+  artifactKey: Guid(73903ee6163682f4bb561c7b19894ac8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_x1_02.prefab using Guid(73903ee6163682f4bb561c7b19894ac8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0d7897a477aba0f4c883e30d8b2f72a2') in 0.097487 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Stairs_Double_01.prefab
+  artifactKey: Guid(f0506d9df0b01704c9f190d477946c34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Stairs_Double_01.prefab using Guid(f0506d9df0b01704c9f190d477946c34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3cf9c86a1cde00154ace7c2fc821aeea') in 0.159168 seconds 
+Number of asset objects unloaded after import = 27
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Curved_End_Concrete_01.prefab
+  artifactKey: Guid(7ed563e5242414b4cae2489c07d08277) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Curved_End_Concrete_01.prefab using Guid(7ed563e5242414b4cae2489c07d08277) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'faf45fdb8837a704b941cec1dda59a35') in 0.171858 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ladder_End_Rust_01.prefab
+  artifactKey: Guid(c5a83171eab137d4db44b53e8b5b4e96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Ladder_End_Rust_01.prefab using Guid(c5a83171eab137d4db44b53e8b5b4e96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5190a43bb8788d74296378e62f4498ca') in 0.103596 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_x2_01.prefab
+  artifactKey: Guid(ec2a27f3d025009419d833762d3255c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Concrete_x2_01.prefab using Guid(ec2a27f3d025009419d833762d3255c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd5288a4e4f07b8f316987735b61685bf') in 0.097944 seconds 
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_Curved_Wood_01.prefab
+  artifactKey: Guid(b5a5d3ef28890534ca99315ab7b9a6f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_Curved_Wood_01.prefab using Guid(b5a5d3ef28890534ca99315ab7b9a6f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b1cd08f26a436c390c53f46e6f2ad0be') in 0.184195 seconds 
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_Door_01.prefab
+  artifactKey: Guid(a8f5d14c08824204c97edaa7cf1ef854) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_Door_01.prefab using Guid(a8f5d14c08824204c97edaa7cf1ef854) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '567ab60e7f0e6f9eb8dd950133b1ebb9') in 0.206197 seconds 
+Number of asset objects unloaded after import = 22
+========================================================================
+Received Import Request.
+  Time since last request: 0.000274 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_x2_02.prefab
+  artifactKey: Guid(b88fb61f5826e62418486e36db0e4f90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Container_x2_02.prefab using Guid(b88fb61f5826e62418486e36db0e4f90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '33ee3c19be7b653640f83838e0a03def') in 0.119338 seconds 
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_Curved_Concrete_01.prefab
+  artifactKey: Guid(a4faa5d02dfd21f4eb943a3aaf455f48) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Beam_Curved_Concrete_01.prefab using Guid(a4faa5d02dfd21f4eb943a3aaf455f48) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fd0e9e04dad5ef7257791f79304f08c6') in 0.111280 seconds 
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Curved_Corrugated_01.prefab
+  artifactKey: Guid(3acbaa4ef1e977d4b90f4db11f815b0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Curved_Corrugated_01.prefab using Guid(3acbaa4ef1e977d4b90f4db11f815b0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7f2bc5feebb34d2ddcb4cff10f543bb') in 0.167166 seconds 
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time since last request: 0.000634 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Zombie_Male_01.prefab
+  artifactKey: Guid(b87cb604b959698428935c5d56bd97c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Characters/SM_Chr_Zombie_Male_01.prefab using Guid(b87cb604b959698428935c5d56bd97c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bb5ca910b020840cffc37544754e8547') in 0.165037 seconds 
+Number of asset objects unloaded after import = 240
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Caution_Door_01.prefab
+  artifactKey: Guid(3a78a12e6c316664ba99a2de22c2ed64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonApocalypse/Prefabs/Buildings/SM_Bld_Bunker_Wall_Caution_Door_01.prefab using Guid(3a78a12e6c316664ba99a2de22c2ed64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '491a9c77cb96b1d8a1eed374bf9abbae') in 0.080454 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 139.158036 seconds.
+  path: Assets/PolygonZombies/Prefabs
+  artifactKey: Guid(0b3bbad1452060f43be85b6c521f4584) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 1
+Start importing Assets/PolygonZombies/Prefabs using Guid(0b3bbad1452060f43be85b6c521f4584) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9f4f1b9f3034d03015d4a54a6c36aa18') in 0.031367 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.055739 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Axe_01.prefab
+  artifactKey: Guid(fcfc597c5991b5a4b9e6cdc68c9bb189) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Axe_01.prefab using Guid(fcfc597c5991b5a4b9e6cdc68c9bb189) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5127a2cec1af67d54b1d5230bca98f8f') in 0.316789 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Hobo_Male_01.prefab
+  artifactKey: Guid(af43738424059df46a83c566c110013d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Hobo_Male_01.prefab using Guid(af43738424059df46a83c566c110013d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ed2f6835e90f4e6476ba124dcbf1e33') in 0.111543 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000413 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Grandma_Female_01.prefab
+  artifactKey: Guid(da241a1c1c2f4b344926c84ef25128ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Grandma_Female_01.prefab using Guid(da241a1c1c2f4b344926c84ef25128ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '50292c629eaac37d459a8e55a3cac004') in 0.113784 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Cleaver_01.prefab
+  artifactKey: Guid(32d6b8cf2a577ee46900b258bce6e0fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Cleaver_01.prefab using Guid(32d6b8cf2a577ee46900b258bce6e0fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '90b7ceea8f1007893bdc4192a70a5185') in 0.058468 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000139 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Business_Female_01.prefab
+  artifactKey: Guid(9acbd885df2760d41adcea6334790a96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Business_Female_01.prefab using Guid(9acbd885df2760d41adcea6334790a96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6940a5c662a0b4d93b9ebd1d0de94fe9') in 0.133880 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_HotDogSuit_Male_01.prefab
+  artifactKey: Guid(c07ec1075acf8bc42a7f0ef5e239291d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_HotDogSuit_Male_01.prefab using Guid(c07ec1075acf8bc42a7f0ef5e239291d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e2febab8bf79a4273aab08d617d4f88e') in 0.117646 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000182 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Scissors_01.prefab
+  artifactKey: Guid(b888ad6e3a394f942917fbd28e9ee678) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Scissors_01.prefab using Guid(b888ad6e3a394f942917fbd28e9ee678) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6c9810c5ea70dcd938b042857690e1f1') in 0.057416 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Footballer_Male_01.prefab
+  artifactKey: Guid(5de68a7f859a40a47bf17802c25007c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Footballer_Male_01.prefab using Guid(5de68a7f859a40a47bf17802c25007c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1ab05c8730859f5cf72cba875422a0df') in 0.147671 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Police_Female_01.prefab
+  artifactKey: Guid(3ba6740ea34059446b2030cb1cee74bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Police_Female_01.prefab using Guid(3ba6740ea34059446b2030cb1cee74bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '20c390686757ef71e369b71780413b87') in 0.112017 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000391 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Jacket_Male_01.prefab
+  artifactKey: Guid(ff2cafa10adeb4b43ab64ebe754ad3d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Jacket_Male_01.prefab using Guid(ff2cafa10adeb4b43ab64ebe754ad3d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb702f65fe558e909fb897f6a119153a') in 0.142802 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Father_Male_02.prefab
+  artifactKey: Guid(d2d71fc434431f041b20cef2182d5c3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Father_Male_02.prefab using Guid(d2d71fc434431f041b20cef2182d5c3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '054259889f2ae46244c5fa298f0355a5') in 0.095960 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Paramedic_Female_01.prefab
+  artifactKey: Guid(8d862076c59fabf43b7ca2084f63226f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Paramedic_Female_01.prefab using Guid(8d862076c59fabf43b7ca2084f63226f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '42e11910b9b61795b6ccc93aaedca335') in 0.103028 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Gib_Head_Male_01.prefab
+  artifactKey: Guid(6cd3d43741f543847ab0575862c6fafa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Gib_Head_Male_01.prefab using Guid(6cd3d43741f543847ab0575862c6fafa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '34f007b3f360a9610ba681c8a14e244a') in 0.067828 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Clown_Male_01.prefab
+  artifactKey: Guid(bb116383f6f80bf4d90cb48aeca8e8bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Clown_Male_01.prefab using Guid(bb116383f6f80bf4d90cb48aeca8e8bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5e4eb1ab04507bb8b1f5c882367140a8') in 0.112805 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000092 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Gib_UpperLeg_01.prefab
+  artifactKey: Guid(8b3a8fcdb2f1dbd4a872a21170918f81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Gib_UpperLeg_01.prefab using Guid(8b3a8fcdb2f1dbd4a872a21170918f81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '173d899feb003b3c69a6c576ca6b3deb') in 0.064633 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Diver_Male_01.prefab
+  artifactKey: Guid(c14250d47b6dfbd448ee47b3fd98d89f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Diver_Male_01.prefab using Guid(c14250d47b6dfbd448ee47b3fd98d89f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab85381f7862aed728fc51175c963be5') in 0.111668 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Bar_01.prefab
+  artifactKey: Guid(6bb1ce40e4cc6d0428062ffb0c4be40c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Bar_01.prefab using Guid(6bb1ce40e4cc6d0428062ffb0c4be40c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2a26633e64dc1f013814cddfab6eb117') in 0.055291 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Gib_LowerLeg_01.prefab
+  artifactKey: Guid(f2f7a69296e6a1445a21e69fe29961c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Gib_LowerLeg_01.prefab using Guid(f2f7a69296e6a1445a21e69fe29961c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2234d9e4da4a135ada626ce99948bd74') in 0.096677 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Bride_Female_01.prefab
+  artifactKey: Guid(720442d4dd381894b83efa1d1068d5e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Bride_Female_01.prefab using Guid(720442d4dd381894b83efa1d1068d5e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '88553a35eba1e95c793fc173822b25f5') in 0.183789 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000123 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Hipster_Female_01.prefab
+  artifactKey: Guid(fe2234a2aed6c504ab0c225d7e1a1cc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Hipster_Female_01.prefab using Guid(fe2234a2aed6c504ab0c225d7e1a1cc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd91447d317a33ccbe3de2173b7508dd1') in 0.141026 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Businessman_Male_01.prefab
+  artifactKey: Guid(0e2c74548f9e2284aa68e9dc8544219c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Businessman_Male_01.prefab using Guid(0e2c74548f9e2284aa68e9dc8544219c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ee9ff8bd2a4f3db2bf02e938e10e1e9e') in 0.222039 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.001250 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_FastfoodWorker_Male_01.prefab
+  artifactKey: Guid(2bce6f5837b77684b98b6c0116612065) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_FastfoodWorker_Male_01.prefab using Guid(2bce6f5837b77684b98b6c0116612065) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3c63d37bcdc05fd167583836b337613d') in 0.167706 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_GamerGirl_Female_01.prefab
+  artifactKey: Guid(95aa9f8add096f44abec3dd0a8e6d79c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_GamerGirl_Female_01.prefab using Guid(95aa9f8add096f44abec3dd0a8e6d79c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '433310e599aabc1e83bbe86d2016265b') in 0.115302 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Firefighter_Male_01.prefab
+  artifactKey: Guid(7cb0205c5f7aeba45b91883f9425fcab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Firefighter_Male_01.prefab using Guid(7cb0205c5f7aeba45b91883f9425fcab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '99ec4c31d529e9913b9adb057c2a4adf') in 0.114021 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Grandpa_Male_01.prefab
+  artifactKey: Guid(4bcf20765be80ca43a7cfa0cc4f61d82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Grandpa_Male_01.prefab using Guid(4bcf20765be80ca43a7cfa0cc4f61d82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ec538fabe4cf3f6b5df8979d3fa9626e') in 0.116675 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Bar_02.prefab
+  artifactKey: Guid(be62547a9babe4b4585f92fcf1221828) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Bar_02.prefab using Guid(be62547a9babe4b4585f92fcf1221828) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '46e31d372308dab0e94139cbfff2e329') in 0.126766 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Jacket_Female_01.prefab
+  artifactKey: Guid(3c17e5f77af5ac54d991cf6c5d87082b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Jacket_Female_01.prefab using Guid(3c17e5f77af5ac54d991cf6c5d87082b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1ce7f3eca7643d4b8e19d8adb2cc6ebb') in 0.103013 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_BioHazardSuit_Male_01.prefab
+  artifactKey: Guid(cecba8cbb65991c42a1e7219f8210b9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_BioHazardSuit_Male_01.prefab using Guid(cecba8cbb65991c42a1e7219f8210b9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd9775ef7352d8a17716cb0513e493720') in 0.109022 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Mother_Female_02.prefab
+  artifactKey: Guid(307d9d29af4880045b27ca9862422012) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Mother_Female_02.prefab using Guid(307d9d29af4880045b27ca9862422012) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8cf68a63090a93f34b6ce47120f67d4d') in 0.108695 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Gib_UpperArm_01.prefab
+  artifactKey: Guid(0033af290f47dd14a8c0ea83a0871c8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Gib_UpperArm_01.prefab using Guid(0033af290f47dd14a8c0ea83a0871c8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '83945d29b383c8c9a8f492085adf7c10') in 0.083716 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Bellboy_Male_01.prefab
+  artifactKey: Guid(2165f6a67f710bc47a7cfc0882e7e964) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Bellboy_Male_01.prefab using Guid(2165f6a67f710bc47a7cfc0882e7e964) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '89c62641d8309ba64ac013fd7dc95605') in 0.168385 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Gangster_Male_01.prefab
+  artifactKey: Guid(5090368b8e8213146ba1934c73da6149) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Gangster_Male_01.prefab using Guid(5090368b8e8213146ba1934c73da6149) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4052996a998938209ca2eb7d0b8f9844') in 0.129053 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Military_Male_01.prefab
+  artifactKey: Guid(7c521770c9e780444b9b27cb7183739f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Military_Male_01.prefab using Guid(7c521770c9e780444b9b27cb7183739f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '681124c7ca632ee3d33718e2e3024156') in 0.104984 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Prisoner_Male_01.prefab
+  artifactKey: Guid(fd7713efca146e545aafa284b89a051e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Prisoner_Male_01.prefab using Guid(fd7713efca146e545aafa284b89a051e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '326eaff238af5cdd62bb110af21dbb72') in 0.108545 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Daughter_Female_01.prefab
+  artifactKey: Guid(d04ae7ac97d4d1348887e36a18d950cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Daughter_Female_01.prefab using Guid(d04ae7ac97d4d1348887e36a18d950cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3b527ecf67c0100861af8d9d63ca6833') in 0.129026 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Patient_Female_01.prefab
+  artifactKey: Guid(046d682af511f1843bac35bbeb55eecc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Patient_Female_01.prefab using Guid(046d682af511f1843bac35bbeb55eecc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4bfde02a3ed7245086cf1f95fa0ae8bc') in 0.105989 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Father_Male_01.prefab
+  artifactKey: Guid(08eb0c5855619374381691dec1799669) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Father_Male_01.prefab using Guid(08eb0c5855619374381691dec1799669) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '080839be3aa8615c33d788aef32952c4') in 0.103648 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Gib_LowerArm_01.prefab
+  artifactKey: Guid(1804cdc27b3976e4f9e5e6f49f111477) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Gib_LowerArm_01.prefab using Guid(1804cdc27b3976e4f9e5e6f49f111477) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd52ee0a6a12a383ff88406749b0d31a5') in 0.066140 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Coat_Female_01.prefab
+  artifactKey: Guid(5c839ac340cbdb44983d2d5b689eb849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Coat_Female_01.prefab using Guid(5c839ac340cbdb44983d2d5b689eb849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5265f99193af767285dcc144c9b36fec') in 0.126229 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Knife_01.prefab
+  artifactKey: Guid(7a96ff1fbef47a5448a213939304d272) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Chr_Attach_Knife_01.prefab using Guid(7a96ff1fbef47a5448a213939304d272) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb5ae28313cabb89fefd863d89ca935b') in 0.059115 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000107 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_BusinessShirt_Male_01.prefab
+  artifactKey: Guid(645f5e2b8327af9439e12e9a4222c5c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_BusinessShirt_Male_01.prefab using Guid(645f5e2b8327af9439e12e9a4222c5c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '054ef50f967cac7d4ed1764c99302a46') in 0.092063 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Jock_Male_01.prefab
+  artifactKey: Guid(e05321c6e6ad7b845942de92aafc2395) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Jock_Male_01.prefab using Guid(e05321c6e6ad7b845942de92aafc2395) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4d23defecb9587267adf726d29cfea2b') in 0.105306 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Cheerleader_Female_01.prefab
+  artifactKey: Guid(4003093fe4a231c4d9c155a6540ec590) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Cheerleader_Female_01.prefab using Guid(4003093fe4a231c4d9c155a6540ec590) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e081f2502d9dbf0d0024ef57fcbeec12') in 0.099932 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Hoodie_Male_01.prefab
+  artifactKey: Guid(15fa57f984877cc4f9acd0e63babc93e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Hoodie_Male_01.prefab using Guid(15fa57f984877cc4f9acd0e63babc93e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'add6fabbb6a29af18e13dcaf2bc55f09') in 0.090296 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/PolygonZombies/Prefabs/SM_Gib_Head_Female_01.prefab
+  artifactKey: Guid(30883672591c13f42a2de36f9f320ef2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/SM_Gib_Head_Female_01.prefab using Guid(30883672591c13f42a2de36f9f320ef2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '153723824c407d7a1b179e0e0fb6d3fa') in 0.062980 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Hipster_Male_01.prefab
+  artifactKey: Guid(b1b874e26e62db949baeec17a89ca9eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Hipster_Male_01.prefab using Guid(b1b874e26e62db949baeec17a89ca9eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0df8d594c55e923eecd7733c50617bcb') in 0.097111 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Police_Male_01.prefab
+  artifactKey: Guid(ea757c1578e17134b85ac65be02c4b19) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Police_Male_01.prefab using Guid(ea757c1578e17134b85ac65be02c4b19) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '75b6c66abac1f9c2a8bd9f9c85a81e56') in 0.111720 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000137 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Mother_Female_01.prefab
+  artifactKey: Guid(4b114aae8ad29e34cb3c0117ad7edbd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Mother_Female_01.prefab using Guid(4b114aae8ad29e34cb3c0117ad7edbd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1b4f5f52359caf183329bc1a894ec241') in 0.101806 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Biker_Male_01.prefab
+  artifactKey: Guid(6cb63163261c5a84a8a7410cf0775135) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Biker_Male_01.prefab using Guid(6cb63163261c5a84a8a7410cf0775135) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '43169e47a2961f995acbf0bb1b34bb85') in 0.109109 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 43.002196 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Punk_Female_01.prefab
+  artifactKey: Guid(eb1c725db5a403a40bd409a9bea29cb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Punk_Female_01.prefab using Guid(eb1c725db5a403a40bd409a9bea29cb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a2e12b230185bacbc7727e05f53e13f4') in 0.126492 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Roadworker_Male_01.prefab
+  artifactKey: Guid(478b9cfcbcdb7284bbea515d7f42ea18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Roadworker_Male_01.prefab using Guid(478b9cfcbcdb7284bbea515d7f42ea18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '629725ca117c1b317fdf5a42bd04b0b6') in 0.097040 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_SchoolGirl_Female_01.prefab
+  artifactKey: Guid(b7a521fe7dabb734a87b288a49e9b68b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_SchoolGirl_Female_01.prefab using Guid(b7a521fe7dabb734a87b288a49e9b68b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '377c26fe3294b26b2f9bedf87e2046ea') in 0.106381 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Underwear_Male_01.prefab
+  artifactKey: Guid(46e3fad9d63edad4e95366d675950f78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Underwear_Male_01.prefab using Guid(46e3fad9d63edad4e95366d675950f78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '19be783593c1e80f830b9b6937651c64') in 0.096385 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_RiotCop_Male_01.prefab
+  artifactKey: Guid(83620e573d3f2254199cd946a8601720) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_RiotCop_Male_01.prefab using Guid(83620e573d3f2254199cd946a8601720) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5086620ddfad479c769a31619cfec3f6') in 0.099287 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Underwear_Female_01.prefab
+  artifactKey: Guid(d6d9d31ece8da534098c0e9337b9708a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Underwear_Female_01.prefab using Guid(d6d9d31ece8da534098c0e9337b9708a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '95f9d02cfdb75da98abed03ad1e7cb35') in 0.089969 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_SchoolBoy_Male_01.prefab
+  artifactKey: Guid(77ee7dbaf71e1664fa6fb7b0b13d05a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_SchoolBoy_Male_01.prefab using Guid(77ee7dbaf71e1664fa6fb7b0b13d05a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7092acd92438ac5949469d8a01dabd19') in 0.098565 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Tourist_Male_01.prefab
+  artifactKey: Guid(56339bb877068954cbd9a6c3bacb4826) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Tourist_Male_01.prefab using Guid(56339bb877068954cbd9a6c3bacb4826) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb5ab38aca60098ccb24bf4e1c0cf0de') in 0.090431 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_SummerGirl_Female_01.prefab
+  artifactKey: Guid(f91c7ce3a32256e4eb15f8b3e6191a7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_SummerGirl_Female_01.prefab using Guid(f91c7ce3a32256e4eb15f8b3e6191a7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6d2b13977d81ad80886d00aaaed1fc87') in 0.118274 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Son_Male_01.prefab
+  artifactKey: Guid(e0e167f92e65a254da5ef2b62ad5e710) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Son_Male_01.prefab using Guid(e0e167f92e65a254da5ef2b62ad5e710) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4d8ad623b9dd858de73f4577af9facb9') in 0.117318 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_ShopKeeper_Female_01.prefab
+  artifactKey: Guid(3b53e862d7e73954ea2e8f07c55cec60) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_ShopKeeper_Female_01.prefab using Guid(3b53e862d7e73954ea2e8f07c55cec60) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd391dc1783c31909cf10911081e5e349') in 0.100363 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_Punk_Male_01.prefab
+  artifactKey: Guid(0439985487c8b4342909dcf09068091b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_Punk_Male_01.prefab using Guid(0439985487c8b4342909dcf09068091b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4f4b3821bc71d4718cf133915811ee16') in 0.114569 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/PolygonZombies/Prefabs/Zombie_ShopKeeper_Male_01.prefab
+  artifactKey: Guid(99ea6e59b7824a449888100eea3984a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonZombies/Prefabs/Zombie_ShopKeeper_Male_01.prefab using Guid(99ea6e59b7824a449888100eea3984a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3831d029fd33ca755cf75248643d5d00') in 0.107611 seconds 
+Number of asset objects unloaded after import = 310
+========================================================================
+Received Import Request.
+  Time since last request: 10.982526 seconds.
+  path: Assets/PolygonBossZombies/Prefabs/SM_Chr_ZombieBoss_Blobber_01.prefab
+  artifactKey: Guid(574d3bbe7d1c8684f9101c2b823c5770) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonBossZombies/Prefabs/SM_Chr_ZombieBoss_Blobber_01.prefab using Guid(574d3bbe7d1c8684f9101c2b823c5770) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '53a762c3b95f6187f04d34d9c24521fc') in 0.260383 seconds 
+Number of asset objects unloaded after import = 146
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/PolygonBossZombies/Prefabs/SM_Chr_ZombieBoss_Slobber_01.prefab
+  artifactKey: Guid(6e6f4b3417a0abb45b1cce8fdf021eb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonBossZombies/Prefabs/SM_Chr_ZombieBoss_Slobber_01.prefab using Guid(6e6f4b3417a0abb45b1cce8fdf021eb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3da96e502fa38c72ae1077371b644113') in 0.118820 seconds 
+Number of asset objects unloaded after import = 136
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonBossZombies/Prefabs/SM_Chr_ZombieBoss_Brute_01.prefab
+  artifactKey: Guid(602e2bafea94085478f3eb9b58f4f7b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonBossZombies/Prefabs/SM_Chr_ZombieBoss_Brute_01.prefab using Guid(602e2bafea94085478f3eb9b58f4f7b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a88304f67244d71b29bf276ecb343aa6') in 0.156250 seconds 
+Number of asset objects unloaded after import = 146
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonBossZombies/Prefabs/SM_Chr_ZombieBoss_Wretch_01.prefab
+  artifactKey: Guid(a3029e28af10f4f458f5d25d6118a906) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonBossZombies/Prefabs/SM_Chr_ZombieBoss_Wretch_01.prefab using Guid(a3029e28af10f4f458f5d25d6118a906) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c6ea09298918cd68b0e668b9e8a2ff59') in 0.106398 seconds 
+Number of asset objects unloaded after import = 128
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.008395 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.07 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  4.723 seconds
+Domain Reload Profiling:
+	ReloadAssembly (4724ms)
+		BeginReloadAssembly (548ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (16ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (139ms)
+		EndReloadAssembly (3870ms)
+			LoadAssemblies (315ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (2345ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (85ms)
+			SetupLoadedEditorAssemblies (1193ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (3ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (68ms)
+				ProcessInitializeOnLoadAttributes (1072ms)
+				ProcessInitializeOnLoadMethodAttributes (30ms)
+				AfterProcessingInitializeOnLoad (11ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (13ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 1.96 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3076 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 20 unused Assets / (22.7 KB). Loaded Objects now: 3593.
+Memory consumption went from 135.2 MB to 135.2 MB.
+Total: 5.427300 ms (FindLiveObjects: 0.450400 ms CreateObjectMapping: 0.304200 ms MarkObjects: 4.618800 ms  DeleteObjects: 0.051300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.008976 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.28 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  2.519 seconds
+Domain Reload Profiling:
+	ReloadAssembly (2521ms)
+		BeginReloadAssembly (327ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (9ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (62ms)
+		EndReloadAssembly (2081ms)
+			LoadAssemblies (271ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (751ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (80ms)
+			SetupLoadedEditorAssemblies (1083ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (73ms)
+				ProcessInitializeOnLoadAttributes (972ms)
+				ProcessInitializeOnLoadMethodAttributes (21ms)
+				AfterProcessingInitializeOnLoad (7ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (7ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 1.79 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3078 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 19 unused Assets / (21.9 KB). Loaded Objects now: 3599.
+Memory consumption went from 135.4 MB to 135.4 MB.
+Total: 4.642900 ms (FindLiveObjects: 0.599800 ms CreateObjectMapping: 0.241300 ms MarkObjects: 3.758200 ms  DeleteObjects: 0.041900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 618.088163 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs
+  artifactKey: Guid(cae0bde811e976f42b443c34e8e1d99e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs using Guid(cae0bde811e976f42b443c34e8e1d99e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0819e19fce50a86afb75f74f76ed5295') in 0.044795 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.044806 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_ALL_01.prefab
+  artifactKey: Guid(f56bad1b4dcaf3849a2a9fdf56336b57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_ALL_01.prefab using Guid(f56bad1b4dcaf3849a2a9fdf56336b57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c48b2a4dda1272b4f5c572457ffec979') in 0.497684 seconds 
+Number of asset objects unloaded after import = 718
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Pointer_Collar_01.prefab
+  artifactKey: Guid(44ebed36533a1814ca12fe9fe6a2e0cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Pointer_Collar_01.prefab using Guid(44ebed36533a1814ca12fe9fe6a2e0cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a7ca2285db99e0ae13f5ed36fc148f30') in 0.057071 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_GermanShepherd_Collar_01.prefab
+  artifactKey: Guid(797471026413bdf40945207756db2d25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_GermanShepherd_Collar_01.prefab using Guid(797471026413bdf40945207756db2d25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '925ae189398b1d1667bc0fc816a244fa') in 0.051850 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Hellhound_01.prefab
+  artifactKey: Guid(93b055cb6d6acc94abfd0cc43ad589af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Hellhound_01.prefab using Guid(93b055cb6d6acc94abfd0cc43ad589af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd3b7a41ab4e913259f08ce281f175c00') in 0.056893 seconds 
+Number of asset objects unloaded after import = 181
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Greyhound_01.prefab
+  artifactKey: Guid(e93504d0f831bdc4b8521547bb37b10a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Greyhound_01.prefab using Guid(e93504d0f831bdc4b8521547bb37b10a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '060895388947a428f4351c52adfc355b') in 0.058835 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Husky_Collar_01.prefab
+  artifactKey: Guid(13c6cffce602c9348bfa97b77d9ed3c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Husky_Collar_01.prefab using Guid(13c6cffce602c9348bfa97b77d9ed3c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f70b9fb205eaeaab864937891844f28b') in 0.060643 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Shiba_Collar_01.prefab
+  artifactKey: Guid(2c83737482e87204f9189327fcc5a6ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Shiba_Collar_01.prefab using Guid(2c83737482e87204f9189327fcc5a6ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef1f1f6832c0e6c3d738df0a96bed7f5') in 0.045624 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Zombie_Doberman_01.prefab
+  artifactKey: Guid(da4a96e84678bea46917931ceefca5a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Zombie_Doberman_01.prefab using Guid(da4a96e84678bea46917931ceefca5a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2b241f756930a7c7a787491622fe5693') in 0.065948 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_GoldenRetrieve_Collar_01.prefab
+  artifactKey: Guid(054f9a9ae01d4d245a6e78650a3778d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_GoldenRetrieve_Collar_01.prefab using Guid(054f9a9ae01d4d245a6e78650a3778d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c3d6a287c5da5addb4b73c92267b3c54') in 0.067917 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Dalmatian_01.prefab
+  artifactKey: Guid(d2141503781e43a40816b3bd9ec9cbb6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Dalmatian_01.prefab using Guid(d2141503781e43a40816b3bd9ec9cbb6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '337aee36a8dd8a7c68ab96644035fad8') in 0.068587 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000134 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Dalmatian_Collar_01.prefab
+  artifactKey: Guid(74b75087eb079a74fb270097d372dc12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Dalmatian_Collar_01.prefab using Guid(74b75087eb079a74fb270097d372dc12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6af07d0b6fb14b4074596acc7039bf16') in 0.054153 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Pointer_01.prefab
+  artifactKey: Guid(7ef0eb6229057974ab1d8b3f9d5a1eff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Pointer_01.prefab using Guid(7ef0eb6229057974ab1d8b3f9d5a1eff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e4dd645b2b7d0c1f2e00934f4fc5619f') in 0.070941 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Doberman_01.prefab
+  artifactKey: Guid(fdaf63f7b0ece6a46954011e9556dcb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Doberman_01.prefab using Guid(fdaf63f7b0ece6a46954011e9556dcb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3b7b28d1f2d3b876e893342af7225ebe') in 0.045342 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Scifi_01.prefab
+  artifactKey: Guid(e2f5da6eb14692b4383ebb6af4c9beba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Scifi_01.prefab using Guid(e2f5da6eb14692b4383ebb6af4c9beba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cbc08466ba7cf83c15203e2105a1d46a') in 0.041062 seconds 
+Number of asset objects unloaded after import = 180
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Robot_01.prefab
+  artifactKey: Guid(4ae7cffd25fa2734785453e9591adaa2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Robot_01.prefab using Guid(4ae7cffd25fa2734785453e9591adaa2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2e8e759f09be59f1947c56b65b0f55d2') in 0.059132 seconds 
+Number of asset objects unloaded after import = 180
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Husky_01.prefab
+  artifactKey: Guid(5a5c50529ffc22c44a46697d7437a32a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Husky_01.prefab using Guid(5a5c50529ffc22c44a46697d7437a32a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ae540e0839f1248541134f5c96a7c3de') in 0.056781 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Fox_01.prefab
+  artifactKey: Guid(f685dbe9fbcb12b4dae76f74850be02d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Fox_01.prefab using Guid(f685dbe9fbcb12b4dae76f74850be02d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '08895b2b782e4bacead7ea9cf284dce7') in 0.063848 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Labrador_01.prefab
+  artifactKey: Guid(a255fcf633ed9cc458469318d3f7c20c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Labrador_01.prefab using Guid(a255fcf633ed9cc458469318d3f7c20c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3da6ccd8932c650414d57daae4ee01c8') in 0.052226 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Wolf_01.prefab
+  artifactKey: Guid(124eaf1613f08af408ff81d78f284efc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Wolf_01.prefab using Guid(124eaf1613f08af408ff81d78f284efc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7c4c9cdc5c7c3ce2437ee4578d0076e7') in 0.045275 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_GermanShepherd_01.prefab
+  artifactKey: Guid(7d201e7e1e2768f44847e339cdbd6996) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_GermanShepherd_01.prefab using Guid(7d201e7e1e2768f44847e339cdbd6996) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '88b0db7e4b7397511da1e08c7080e254') in 0.054336 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Doberman_Collar_01.prefab
+  artifactKey: Guid(dc7d9d43db6036640bcfe0ed6ee519f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Doberman_Collar_01.prefab using Guid(dc7d9d43db6036640bcfe0ed6ee519f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '02ffad1415c725586aed4d2e0111e8d1') in 0.045810 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Greyhound_Collar_01.prefab
+  artifactKey: Guid(b09ebfbe08f163d4cb7d1e420fcb9dbb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Greyhound_Collar_01.prefab using Guid(b09ebfbe08f163d4cb7d1e420fcb9dbb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'acf5c1f0b5760d6a37ebfb2857bf283b') in 0.058349 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Zombie_GermanShepherd_01.prefab
+  artifactKey: Guid(af55f83ba17e83d49853886cd1fb6457) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Zombie_GermanShepherd_01.prefab using Guid(af55f83ba17e83d49853886cd1fb6457) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e65f898f4ef8a8dc075970729f7b3226') in 0.058242 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_GoldenRetrieve_01.prefab
+  artifactKey: Guid(526da79ffbad1c145ba055316ab9ae2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_GoldenRetrieve_01.prefab using Guid(526da79ffbad1c145ba055316ab9ae2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '344f30b6535a8da7736344a05d1c66b0') in 0.069935 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Ridgeback_Collar_01.prefab
+  artifactKey: Guid(a128c3bb59213eb4e818a2eefc13aa27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Ridgeback_Collar_01.prefab using Guid(a128c3bb59213eb4e818a2eefc13aa27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '49e8c28d1895feb675ec530e8c34deda') in 0.065361 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Shiba_01.prefab
+  artifactKey: Guid(cabc3d27a967fc242a9c470077bb48b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Shiba_01.prefab using Guid(cabc3d27a967fc242a9c470077bb48b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '57fc2c3a5a50da14df7dfd590ed4fb8f') in 0.064060 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Labrador_Collar_01.prefab
+  artifactKey: Guid(4a1cba06591455d4f9cf03f80d852bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Labrador_Collar_01.prefab using Guid(4a1cba06591455d4f9cf03f80d852bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'afde577ab979f432fe51e0a6c7081739') in 0.053539 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Ridgeback_01.prefab
+  artifactKey: Guid(4322fd40307633543a365e51fb46939b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Ridgeback_01.prefab using Guid(4322fd40307633543a365e51fb46939b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e94ef73f493a1265f382ec6e6daf869d') in 0.045646 seconds 
+Number of asset objects unloaded after import = 227
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Coyote_01.prefab
+  artifactKey: Guid(993501ce767b2e04d97bfe6445b59791) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/PolygonDog/Prefabs/Dogs/Unity_SK_Animals_Dog_Coyote_01.prefab using Guid(993501ce767b2e04d97bfe6445b59791) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5caef3dc80c249c624467f00f4b24294') in 0.044716 seconds 
+Number of asset objects unloaded after import = 227
